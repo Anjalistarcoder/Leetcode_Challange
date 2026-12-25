@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0785-is-graph-bipartite) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1020-number-of-enclaves) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 ## Binary Search Tree
 |  |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1020-number-of-enclaves) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## String
 |  |
 | ------- |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0785-is-graph-bipartite) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Topological Sort
 |  |
 | ------- |
@@ -356,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0130-surrounded-regions) |
 | [0785-is-graph-bipartite](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1020-number-of-enclaves) |
+| [1319-number-of-operations-to-make-network-connected](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Graph Coloring
 |  |
 | ------- |
