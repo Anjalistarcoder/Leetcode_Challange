@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2974-minimum-number-game](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2974-minimum-number-game) |
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0029-divide-two-integers) |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1903-largest-odd-number-in-string) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
