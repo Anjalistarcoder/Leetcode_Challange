@@ -293,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2953-count-complete-substrings](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2953-count-complete-substrings) |
+| [3019-number-of-changing-keys](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/3019-number-of-changing-keys) |
 ## Divide and Conquer
 |  |
 | ------- |
