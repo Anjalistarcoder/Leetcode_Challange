@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2588-count-the-number-of-beautiful-subarrays) |
+| [2974-minimum-number-game](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2974-minimum-number-game) |
 ## Stack
 |  |
 | ------- |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0349-intersection-of-two-arrays) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
+| [2974-minimum-number-game](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2974-minimum-number-game) |
 ## Tree
 |  |
 | ------- |
@@ -309,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0735-asteroid-collision](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0735-asteroid-collision) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1441-build-an-array-with-stack-operations) |
+| [2974-minimum-number-game](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2974-minimum-number-game) |
 ## Graph Theory
 |  |
 | ------- |
@@ -423,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0023-merge-k-sorted-lists) |
+| [2974-minimum-number-game](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2974-minimum-number-game) |
 ## Tournament Sort
 |  |
 | ------- |
