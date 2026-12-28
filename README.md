@@ -364,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0029-divide-two-integers) |
+| [1486-xor-operation-in-an-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1486-xor-operation-in-an-array) |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1903-largest-odd-number-in-string) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -372,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0029-divide-two-integers) |
+| [1486-xor-operation-in-an-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1486-xor-operation-in-an-array) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 ## Union-Find
 |  |
