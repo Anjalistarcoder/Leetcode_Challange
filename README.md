@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2974-minimum-number-game](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2974-minimum-number-game) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1903-largest-odd-number-in-string) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2953-count-complete-substrings](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2953-count-complete-substrings) |
 ## Divide and Conquer
@@ -392,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0349-intersection-of-two-arrays) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Manacher
 |  |
 | ------- |
