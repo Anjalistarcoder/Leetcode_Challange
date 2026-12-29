@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1441-build-an-array-with-stack-operations](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1441-build-an-array-with-stack-operations) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
+| [1550-three-consecutive-odds](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1550-three-consecutive-odds) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2114-maximum-number-of-words-found-in-sentences) |
