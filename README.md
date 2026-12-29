@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2588-count-the-number-of-beautiful-subarrays](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2588-count-the-number-of-beautiful-subarrays) |
 | [2953-count-complete-substrings](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2953-count-complete-substrings) |
 ## Linked List
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0709-to-lower-case) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1903-largest-odd-number-in-string) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2114-maximum-number-of-words-found-in-sentences) |
