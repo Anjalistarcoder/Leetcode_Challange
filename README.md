@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0040-combination-sum-ii) |
 | [0056-merge-intervals](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0056-merge-intervals) |
+| [0066-plus-one](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0075-sort-colors) |
 | [0079-word-search](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0084-largest-rectangle-in-histogram) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0029-divide-two-integers) |
+| [0066-plus-one](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0066-plus-one) |
 | [1486-xor-operation-in-an-array](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1486-xor-operation-in-an-array) |
 | [1903-largest-odd-number-in-string](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1903-largest-odd-number-in-string) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2520-count-the-digits-that-divide-a-number) |
