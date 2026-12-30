@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0410-split-array-largest-sum) |
+| [0414-third-maximum-number](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0493-reverse-pairs) |
 | [0542-01-matrix](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0542-01-matrix) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0414-third-maximum-number) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [2974-minimum-number-game](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/2974-minimum-number-game) |
