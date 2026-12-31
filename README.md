@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0138-copy-list-with-random-pointer](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0138-copy-list-with-random-pointer) |
 | [0148-sort-list](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0148-sort-list) |
+| [0203-remove-linked-list-elements](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0203-remove-linked-list-elements) |
 | [0328-odd-even-linked-list](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0328-odd-even-linked-list) |
 | [0622-design-circular-queue](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0622-design-circular-queue) |
 ## Backtracking
@@ -435,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0021-merge-two-sorted-lists) |
+| [0203-remove-linked-list-elements](https://github.com/Anjalistarcoder/Leetcode_Challange/tree/master/0203-remove-linked-list-elements) |
 ## Sliding Window
 |  |
 | ------- |
